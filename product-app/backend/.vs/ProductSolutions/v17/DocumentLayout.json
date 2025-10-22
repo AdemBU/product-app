@@ -1,0 +1,220 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ademc\\Desktop\\projeler\\product-app\\backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{225FDD21-C4CF-4F12-89FC-9589073CCC1B}|src\\ProductApi\\ProductApi.csproj|c:\\users\\ademc\\desktop\\projeler\\product-app\\backend\\src\\productapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{225FDD21-C4CF-4F12-89FC-9589073CCC1B}|src\\ProductApi\\ProductApi.csproj|solutionrelative:src\\productapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{225FDD21-C4CF-4F12-89FC-9589073CCC1B}|src\\ProductApi\\ProductApi.csproj|c:\\users\\ademc\\desktop\\projeler\\product-app\\backend\\src\\productapi\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{225FDD21-C4CF-4F12-89FC-9589073CCC1B}|src\\ProductApi\\ProductApi.csproj|solutionrelative:src\\productapi\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{225FDD21-C4CF-4F12-89FC-9589073CCC1B}|src\\ProductApi\\ProductApi.csproj|c:\\users\\ademc\\desktop\\projeler\\product-app\\backend\\src\\productapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{225FDD21-C4CF-4F12-89FC-9589073CCC1B}|src\\ProductApi\\ProductApi.csproj|solutionrelative:src\\productapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{225FDD21-C4CF-4F12-89FC-9589073CCC1B}|src\\ProductApi\\ProductApi.csproj|c:\\users\\ademc\\desktop\\projeler\\product-app\\backend\\src\\productapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{225FDD21-C4CF-4F12-89FC-9589073CCC1B}|src\\ProductApi\\ProductApi.csproj|solutionrelative:src\\productapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{225FDD21-C4CF-4F12-89FC-9589073CCC1B}|src\\ProductApi\\ProductApi.csproj|c:\\users\\ademc\\desktop\\projeler\\product-app\\backend\\src\\productapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{225FDD21-C4CF-4F12-89FC-9589073CCC1B}|src\\ProductApi\\ProductApi.csproj|solutionrelative:src\\productapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{225FDD21-C4CF-4F12-89FC-9589073CCC1B}|src\\ProductApi\\ProductApi.csproj|c:\\users\\ademc\\desktop\\projeler\\product-app\\backend\\src\\productapi\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{225FDD21-C4CF-4F12-89FC-9589073CCC1B}|src\\ProductApi\\ProductApi.csproj|solutionrelative:src\\productapi\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{225FDD21-C4CF-4F12-89FC-9589073CCC1B}|src\\ProductApi\\ProductApi.csproj|c:\\users\\ademc\\desktop\\projeler\\product-app\\backend\\src\\productapi\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{225FDD21-C4CF-4F12-89FC-9589073CCC1B}|src\\ProductApi\\ProductApi.csproj|solutionrelative:src\\productapi\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{225FDD21-C4CF-4F12-89FC-9589073CCC1B}|src\\ProductApi\\ProductApi.csproj|c:\\users\\ademc\\desktop\\projeler\\product-app\\backend\\src\\productapi\\dtos\\createproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{225FDD21-C4CF-4F12-89FC-9589073CCC1B}|src\\ProductApi\\ProductApi.csproj|solutionrelative:src\\productapi\\dtos\\createproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{225FDD21-C4CF-4F12-89FC-9589073CCC1B}|src\\ProductApi\\ProductApi.csproj|c:\\users\\ademc\\desktop\\projeler\\product-app\\backend\\src\\productapi\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{225FDD21-C4CF-4F12-89FC-9589073CCC1B}|src\\ProductApi\\ProductApi.csproj|solutionrelative:src\\productapi\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{225FDD21-C4CF-4F12-89FC-9589073CCC1B}|src\\ProductApi\\ProductApi.csproj|c:\\users\\ademc\\desktop\\projeler\\product-app\\backend\\src\\productapi\\services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{225FDD21-C4CF-4F12-89FC-9589073CCC1B}|src\\ProductApi\\ProductApi.csproj|solutionrelative:src\\productapi\\services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{225FDD21-C4CF-4F12-89FC-9589073CCC1B}|src\\ProductApi\\ProductApi.csproj|c:\\users\\ademc\\desktop\\projeler\\product-app\\backend\\src\\productapi\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{225FDD21-C4CF-4F12-89FC-9589073CCC1B}|src\\ProductApi\\ProductApi.csproj|solutionrelative:src\\productapi\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{225FDD21-C4CF-4F12-89FC-9589073CCC1B}|src\\ProductApi\\ProductApi.csproj|c:\\users\\ademc\\desktop\\projeler\\product-app\\backend\\src\\productapi\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{225FDD21-C4CF-4F12-89FC-9589073CCC1B}|src\\ProductApi\\ProductApi.csproj|solutionrelative:src\\productapi\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\ademc\\Desktop\\projeler\\product-app\\backend\\src\\ProductApi\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "src\\ProductApi\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\ademc\\Desktop\\projeler\\product-app\\backend\\src\\ProductApi\\Properties\\launchSettings.json",
+              "RelativeToolTip": "src\\ProductApi\\Properties\\launchSettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-22T08:36:10.851Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ademc\\Desktop\\projeler\\product-app\\backend\\src\\ProductApi\\appsettings.json",
+              "RelativeDocumentMoniker": "src\\ProductApi\\appsettings.json",
+              "ToolTip": "C:\\Users\\ademc\\Desktop\\projeler\\product-app\\backend\\src\\ProductApi\\appsettings.json",
+              "RelativeToolTip": "src\\ProductApi\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-21T21:30:06.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ademc\\Desktop\\projeler\\product-app\\backend\\src\\ProductApi\\Program.cs",
+              "RelativeDocumentMoniker": "src\\ProductApi\\Program.cs",
+              "ToolTip": "C:\\Users\\ademc\\Desktop\\projeler\\product-app\\backend\\src\\ProductApi\\Program.cs",
+              "RelativeToolTip": "src\\ProductApi\\Program.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAACAAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T21:04:35.865Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\ademc\\Desktop\\projeler\\product-app\\backend\\src\\ProductApi\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "src\\ProductApi\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\ademc\\Desktop\\projeler\\product-app\\backend\\src\\ProductApi\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "src\\ProductApi\\Controllers\\ProductsController.cs",
+              "ViewState": "AQIAACIAAAAAAAAAAAAywDAAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T20:51:11.962Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\ademc\\Desktop\\projeler\\product-app\\backend\\src\\ProductApi\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "src\\ProductApi\\Services\\ProductService.cs",
+              "ToolTip": "C:\\Users\\ademc\\Desktop\\projeler\\product-app\\backend\\src\\ProductApi\\Services\\ProductService.cs",
+              "RelativeToolTip": "src\\ProductApi\\Services\\ProductService.cs",
+              "ViewState": "AQIAADIAAAAAAAAAAAAiwEoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T20:33:32.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "C:\\Users\\ademc\\Desktop\\projeler\\product-app\\backend\\src\\ProductApi\\Services\\IProductService.cs",
+              "RelativeDocumentMoniker": "src\\ProductApi\\Services\\IProductService.cs",
+              "ToolTip": "C:\\Users\\ademc\\Desktop\\projeler\\product-app\\backend\\src\\ProductApi\\Services\\IProductService.cs",
+              "RelativeToolTip": "src\\ProductApi\\Services\\IProductService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T20:29:48.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ademc\\Desktop\\projeler\\product-app\\backend\\src\\ProductApi\\Repositories\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "src\\ProductApi\\Repositories\\ProductRepository.cs",
+              "ToolTip": "C:\\Users\\ademc\\Desktop\\projeler\\product-app\\backend\\src\\ProductApi\\Repositories\\ProductRepository.cs",
+              "RelativeToolTip": "src\\ProductApi\\Repositories\\ProductRepository.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAYwCwAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T20:00:11.705Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ademc\\Desktop\\projeler\\product-app\\backend\\src\\ProductApi\\Interfaces\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "src\\ProductApi\\Interfaces\\IProductRepository.cs",
+              "ToolTip": "C:\\Users\\ademc\\Desktop\\projeler\\product-app\\backend\\src\\ProductApi\\Interfaces\\IProductRepository.cs",
+              "RelativeToolTip": "src\\ProductApi\\Interfaces\\IProductRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T19:57:29.113Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\ademc\\Desktop\\projeler\\product-app\\backend\\src\\ProductApi\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "src\\ProductApi\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\ademc\\Desktop\\projeler\\product-app\\backend\\src\\ProductApi\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "src\\ProductApi\\Data\\AppDbContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T19:56:16.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductDto.cs",
+              "DocumentMoniker": "C:\\Users\\ademc\\Desktop\\projeler\\product-app\\backend\\src\\ProductApi\\DTOs\\ProductDto.cs",
+              "RelativeDocumentMoniker": "src\\ProductApi\\DTOs\\ProductDto.cs",
+              "ToolTip": "C:\\Users\\ademc\\Desktop\\projeler\\product-app\\backend\\src\\ProductApi\\DTOs\\ProductDto.cs",
+              "RelativeToolTip": "src\\ProductApi\\DTOs\\ProductDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAvAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T19:54:46.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CreateProductDto.cs",
+              "DocumentMoniker": "C:\\Users\\ademc\\Desktop\\projeler\\product-app\\backend\\src\\ProductApi\\DTOs\\CreateProductDto.cs",
+              "RelativeDocumentMoniker": "src\\ProductApi\\DTOs\\CreateProductDto.cs",
+              "ToolTip": "C:\\Users\\ademc\\Desktop\\projeler\\product-app\\backend\\src\\ProductApi\\DTOs\\CreateProductDto.cs",
+              "RelativeToolTip": "src\\ProductApi\\DTOs\\CreateProductDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T19:53:41.644Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\ademc\\Desktop\\projeler\\product-app\\backend\\src\\ProductApi\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "src\\ProductApi\\Entities\\Product.cs",
+              "ToolTip": "C:\\Users\\ademc\\Desktop\\projeler\\product-app\\backend\\src\\ProductApi\\Entities\\Product.cs",
+              "RelativeToolTip": "src\\ProductApi\\Entities\\Product.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T19:43:48.611Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
